@@ -1,0 +1,26 @@
+[
+    {
+        "Name": "Arthur Dent",
+        "Address": "155 Country Lane",
+        "City": "Cottington",
+        "Phone": "226-7709"
+    },
+    {
+        "Name": "Trillian Astra",
+        "Address": "3 Princess Square",
+        "City": "Newcastle",
+        "Phone": ""
+    },
+    {
+        "Name": "Marvin",
+        "Address": "Heart of Gold",
+        "City": "",
+        "Phone": ""
+    },
+    {
+        "Name": "Zaphod Beeblebrox",
+        "Address": "Total Perspective Vortex",
+        "City": "",
+        "Phone": ""
+    }
+]
